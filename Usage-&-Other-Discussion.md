@@ -1,1 +1,0 @@
-This repository can be used to find pulsars.
