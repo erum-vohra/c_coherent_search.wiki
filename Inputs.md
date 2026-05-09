@@ -1,5 +1,3 @@
-# Inputs
-
 Other than built-in modules, the packages required for this program are: `numpy`, `tqdm`, `ctypes`, and `fftw`. All of these can be installed with `conda` or another package manager of your choice.
 
 To build the functions written in C:
