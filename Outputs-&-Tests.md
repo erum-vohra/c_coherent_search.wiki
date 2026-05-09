@@ -1,0 +1,3 @@
+The main program, `coherent_search.py`, outputs a list of pulsar candiates....
+
+To test that the program works properly, there are tests. `` tests...``...``.
